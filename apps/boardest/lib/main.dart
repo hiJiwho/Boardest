@@ -23,6 +23,7 @@ import 'views/setup_wizard_view.dart';
 import 'views/dashboard_view.dart';
 import 'views/boardest_tools_view.dart';
 import 'views/boardest_cloud_view.dart';
+import 'widgets/boardest_sunset_gate.dart';
 import 'services/demo_class_allocator_service.dart';
 import 'services/update_service.dart';
 import 'helpers/startup_helper.dart';
@@ -426,7 +427,7 @@ class MyApp extends StatelessWidget {
           fontFamily: 'SiwonhanSeolreim',
         ),
       ),
-      home: home,
+      home: BoardestSunsetGate(child: home),
     );
   }
 }
